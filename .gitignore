@@ -1,0 +1,35 @@
+# Virtual environments
+myvenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+runs/
+
+# # Training outputs / checkpoints
+# checkpoints/
+# *.ckpt
+# *.pt
+# *.pth
+
+# Environment files
+.env
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
